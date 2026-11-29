@@ -24,7 +24,13 @@
       "instagram": "https://www.instagram.com/miyamotosanae520/",
       "facebook": "https://www.facebook.com/sanae.miyamoto.750"
     },
-    "join_private": "https://script.google.com/macros/s/AKfycbzhI0ldO3mAHBvLnm1ELb0fQTDu8H5MCNX6z8iOze5nqXf_Tx4iCeKS5dmarIwelDux/exec"
+    "join_private": "https://script.google.com/macros/s/AKfycbzhI0ldO3mAHBvLnm1ELb0fQTDu8H5MCNX6z8iOze5nqXf_Tx4iCeKS5dmarIwelDux/exec",
+    "private_links": [
+      [
+        "HP 管理画面",
+        "https://miyamoto-hp.miyamoto-sanae.workers.dev/admin/"
+      ]
+    ]
   },
   {
     "slug": "fujita",
@@ -37,7 +43,13 @@
       "instagram": "https://www.instagram.com/mayumi___0117/",
       "facebook": "https://www.facebook.com/mayumi.fujita.tokushima"
     },
-    "join_private": "https://script.google.com/macros/s/AKfycbzOUDA5RCI0cBASjFsodGcVJnFiHXE40Bfkruo2TkP_CaOO0fPYZ19a4gCUw1ScMYr5/exec"
+    "join_private": "https://script.google.com/macros/s/AKfycbzOUDA5RCI0cBASjFsodGcVJnFiHXE40Bfkruo2TkP_CaOO0fPYZ19a4gCUw1ScMYr5/exec",
+    "private_links": [
+      [
+        "HP 管理画面",
+        "https://fujita-hp.fujita-mayumi.workers.dev/admin/"
+      ]
+    ]
   },
   {
     "slug": "kori",
@@ -50,7 +62,21 @@
       "instagram": "https://www.instagram.com/makimaki9777/",
       "facebook": "https://www.facebook.com/kori18makiko"
     },
-    "join_private": "https://script.google.com/macros/s/AKfycbw_AK7PhbXUEMP0xu6RtlZxL1DdDV90uKZwfkKnQppCfm3RHrhdTcEsW2OkcE6n83WAkw/exec"
+    "join_private": "https://script.google.com/macros/s/AKfycbw_AK7PhbXUEMP0xu6RtlZxL1DdDV90uKZwfkKnQppCfm3RHrhdTcEsW2OkcE6n83WAkw/exec",
+    "private_links": [
+      [
+        "HP 管理画面",
+        "https://koori-hp.makimaki2006.workers.dev/admin/"
+      ],
+      [
+        "DEV版 HP",
+        "https://koori-hp-dev.makimaki2006.workers.dev/"
+      ],
+      [
+        "DEV版 管理画面",
+        "https://koori-hp-dev.makimaki2006.workers.dev/admin/"
+      ]
+    ]
   },
   {
     "slug": "nitta",
@@ -63,7 +89,13 @@
       "instagram": "https://www.instagram.com/nicchan_nitta/",
       "facebook": "https://www.facebook.com/hiroyuki.nitta727"
     },
-    "join_private": "https://script.google.com/macros/s/AKfycbzIjnnxByKT1H_RZUio54n14wGFsxjoxaAjQ69FSNlVMGHh3yZQuI_kZhr3cwmDxEvD/exec"
+    "join_private": "https://script.google.com/macros/s/AKfycbzIjnnxByKT1H_RZUio54n14wGFsxjoxaAjQ69FSNlVMGHh3yZQuI_kZhr3cwmDxEvD/exec",
+    "private_links": [
+      [
+        "HP 管理画面",
+        "https://nitta-hp.nicchan.workers.dev/admin/"
+      ]
+    ]
   },
   {
     "slug": "kuroshita",

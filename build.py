@@ -146,6 +146,8 @@ def build_private(people):
         # 確認用ページだけに出す後援会入会申込フォーム（公開のまとめページには出さない）
         if "join_private" in p:
             rows.append(private_row(SERVICES["join"][0], SERVICES["join"][1], p["join_private"]))
+        # 確認用ページだけに出す HP 管理画面・DEV 版（公開のまとめページには出さない）
+        rows += [private_row(label, "#8a5a00", url) for label, url in p.get("private_links", [])]
         sections.append(f'<section id="{p["slug"]}" style="--c:{p["color"]}">'
                         f'<h2>{num} {name}<small>{html.escape(p["area"])}</small></h2>\n'
                         + "\n".join(rows) + "\n</section>")
