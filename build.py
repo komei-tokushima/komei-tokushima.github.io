@@ -143,6 +143,9 @@ def build_private(people):
         rows = [private_row("まとめページ（QRの飛び先）", "#333", f'{BASE}/{p["slug"]}/', "row top")]
         rows += [private_row(SERVICES[k][0], SERVICES[k][1], p["links"][k])
                  for k in SERVICES if k in p["links"]]
+        # 確認用ページだけに出す後援会入会申込フォーム（公開のまとめページには出さない）
+        if "join_private" in p:
+            rows.append(private_row(SERVICES["join"][0], SERVICES["join"][1], p["join_private"]))
         sections.append(f'<section id="{p["slug"]}" style="--c:{p["color"]}">'
                         f'<h2>{num} {name}<small>{html.escape(p["area"])}</small></h2>\n'
                         + "\n".join(rows) + "\n</section>")
