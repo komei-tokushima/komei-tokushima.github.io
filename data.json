@@ -23,7 +23,8 @@
       "x": "https://x.com/Miyamotoonxg",
       "instagram": "https://www.instagram.com/miyamotosanae520/",
       "facebook": "https://www.facebook.com/sanae.miyamoto.750"
-    }
+    },
+    "join_private": "https://script.google.com/macros/s/AKfycbzhI0ldO3mAHBvLnm1ELb0fQTDu8H5MCNX6z8iOze5nqXf_Tx4iCeKS5dmarIwelDux/exec"
   },
   {
     "slug": "fujita",
@@ -35,7 +36,8 @@
       "x": "https://x.com/fmayumisan",
       "instagram": "https://www.instagram.com/mayumi___0117/",
       "facebook": "https://www.facebook.com/mayumi.fujita.tokushima"
-    }
+    },
+    "join_private": "https://script.google.com/macros/s/AKfycbzOUDA5RCI0cBASjFsodGcVJnFiHXE40Bfkruo2TkP_CaOO0fPYZ19a4gCUw1ScMYr5/exec"
   },
   {
     "slug": "kori",
@@ -47,7 +49,8 @@
       "x": "https://x.com/kori18makiko",
       "instagram": "https://www.instagram.com/makimaki9777/",
       "facebook": "https://www.facebook.com/kori18makiko"
-    }
+    },
+    "join_private": "https://script.google.com/macros/s/AKfycbw_AK7PhbXUEMP0xu6RtlZxL1DdDV90uKZwfkKnQppCfm3RHrhdTcEsW2OkcE6n83WAkw/exec"
   },
   {
     "slug": "nitta",
@@ -59,7 +62,8 @@
       "x": "https://x.com/nicchan_nitta",
       "instagram": "https://www.instagram.com/nicchan_nitta/",
       "facebook": "https://www.facebook.com/hiroyuki.nitta727"
-    }
+    },
+    "join_private": "https://script.google.com/macros/s/AKfycbzIjnnxByKT1H_RZUio54n14wGFsxjoxaAjQ69FSNlVMGHh3yZQuI_kZhr3cwmDxEvD/exec"
   },
   {
     "slug": "kuroshita",
@@ -71,7 +75,8 @@
       "x": "https://x.com/HHironov",
       "instagram": "https://www.instagram.com/h_kuroshita",
       "line": "https://lin.ee/AMCKrwd"
-    }
+    },
+    "join_private": "https://script.google.com/macros/s/AKfycbyHOrhcdP1c1m3OIi7ToZc-nTKoVSqnY6C5WBEC882F02zD3_8wSn2oFuIUjdMnjgvh2g/exec"
   },
   {
     "slug": "shinomiya",
@@ -80,7 +85,8 @@
     "color": "#2e9b3e",
     "links": {
       "facebook": "https://www.facebook.com/shinomiyayuuji"
-    }
+    },
+    "join_private": "https://script.google.com/macros/s/AKfycbzaZkJ5caqQpxStbw7y0y2h42wtcb0wCUQ9S8AJvTHN20ekTLz5yR9PBd7hNduVL8Uo/exec"
   },
   {
     "slug": "takeichi",
@@ -90,7 +96,8 @@
     "links": {
       "hp": "https://www.komei.or.jp/km/takeichi-namiko-ishii/",
       "facebook": "https://www.facebook.com/namiko.takeichi"
-    }
+    },
+    "join_private": "https://script.google.com/macros/s/AKfycbw18sPTfocAwR9bAAy-fVItfJ9YECouhE19k3sxjYEEcIfoR3qXMeBajKZVkXU9ghCx/exec"
   },
   {
     "slug": "sasaki",
@@ -102,6 +109,7 @@
       "x": "https://x.com/NoriS620",
       "instagram": "https://www.instagram.com/sasaki_noriko0620",
       "facebook": "https://www.facebook.com/noriko.sasaki.0620"
-    }
+    },
+    "join_private": "https://script.google.com/macros/s/AKfycbxLL0xAQ115zbMnz4_kNdVjZUyMPZQXVyfy27TA5t09t3DOHDBhKsC-NcLse3QikpWl/exec"
   }
 ]
